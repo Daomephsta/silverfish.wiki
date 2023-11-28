@@ -10,6 +10,7 @@ Only blocks, items, entity types, fluids, and GameEvents, or their subclasses ar
     * `depth` - Integer - Maximum number of stack frames to save as a registry object's origin. If absent there is no maximum.
 
 **Example silverfish.json**  
+This config will cause the origins of all instances of `net.minecraft.block.Block` and subclasses to be traced.  
 Configuration of other features is required, but not included in this example
 ```json
 {
