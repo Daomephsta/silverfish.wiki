@@ -5,7 +5,8 @@ Origin tracing has significant overhead, disable it when unneeded by emptying th
 Origin tracing is configured by editing [silverfish.json](https://github.com/Daomephsta/silverfish/wiki/FAQ#where-is-silverfishjson)
 
 * `originTracing` - Object
-    * `classes` - Array - Fully qualified names of the registry object classes to enable origin tracing for. Subclasses will also be traced. Only blocks, items, entity types, fluids, and GameEvents, or their subclasses are supported as no other types can cause the `Some intrusive holders were not added to registry` error. If empty or absent, origin tracing is completely disabled, including its Mixins.
+    * `classes` - Array - Fully qualified names of the registry object classes to enable origin tracing for. Subclasses will also be traced.  
+Only blocks, items, entity types, fluids, and GameEvents, or their subclasses are supported as no other types can cause the `Some intrusive holders were not added to registry` error. If empty or absent, origin tracing is completely disabled, including its Mixins.
     * `depth` - Integer - Maximum number of stack frames to save as a registry object's origin. If absent there is no maximum.
 
 **Example silverfish.json**  
